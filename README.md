@@ -152,3 +152,9 @@ A **universal perturbation** is often **more transferable** across architectures
 - Inner attack: **DeepFool** with `num_classes=10`, `max_iter=30` (during UAP run)  
 - Final metric: **Test fooling rate = 79.34%**  
 - Saved artifact: `uap_v.pt`  
+
+---
+
+# Task 2: Paper Distillation
+
+Link to Video Presentation: https://drive.google.com/file/d/1Z2deE-qxdJ14PHso8jXHrR2yOQKRvpQg/view?usp=sharing
